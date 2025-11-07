@@ -1,6 +1,6 @@
 "use client";
 import React, { useState } from "react";
-import ChatPage from "./ChatPage";
+import ChatPage1 from "./ChatPage1";
 
 export default function ChatComponent() {
   const [showChat, setShowChat] = useState(false);
@@ -23,7 +23,7 @@ export default function ChatComponent() {
           </button>
         </div>
       ) : (
-        <ChatPage />
+        <ChatPage1 />
       )}
     </div>
   );

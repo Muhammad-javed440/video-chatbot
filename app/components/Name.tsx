@@ -29,6 +29,8 @@ const Name = () => {
           </Link>
         </div>
 
+        
+
         {/* Right: Desktop View */}
         <div className="hidden md:flex items-center gap-2 sm:gap-3">
           <Link href="/auth/signin">
@@ -70,6 +72,7 @@ const Name = () => {
           </Link>
         </div>
       )}
+      
     </header>
   );
 };

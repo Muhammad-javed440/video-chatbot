@@ -37,7 +37,7 @@ interface Message {
    Defaults & runtime config
    --------------------------- */
 const REMOTE_BACKEND = "sabine-mustiest-scornedly.ngrok-free.dev";
-const DEFAULT_HOST = "192.168.0.117:8009";
+const DEFAULT_HOST = "192.168.0.118:8009";
 
 /* ---------------------------
    Helper utilities
